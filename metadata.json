@@ -1,0 +1,6 @@
+{
+  "name": "조선왕조실록 검색",
+  "description": "조선왕조실록 키워드 검색, 왕 및 연도 필터링, 사건 장소 구글맵 표시, SNS 공유 및 검색 히스토리",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
